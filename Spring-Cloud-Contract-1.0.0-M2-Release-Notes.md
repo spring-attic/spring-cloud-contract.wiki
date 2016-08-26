@@ -74,3 +74,7 @@ You will download the stubs and register them in Eureka.
 It turned out that in M1 there was a bug related to array size assertion of the output JSON. Not only was it turned on by default but to turn it off you had to provide a system property `spring.cloud.contract.verifier.assert.size` equal to `true`. Which obviously makes no sense. That was fixed in M2 so not only by default it is disabled but if you had the aforementioned flag turned on to turn the feature off then you have to to set `spring.cloud.contract.verifier.assert.size` to `false` to turn it off in M2.
 
 Related issue [#60](https://github.com/spring-cloud/spring-cloud-contract/issues/60)
+
+# All features
+
+In orther to see a list of features available for M2 please check out the following [page](https://github.com/spring-cloud/spring-cloud-contract/milestone/2?closed=1)
