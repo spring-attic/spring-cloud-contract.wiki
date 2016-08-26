@@ -1,5 +1,3 @@
-# Spring Cloud Contract 1.0.0 M2 Release Notes
-
 For changes in earlier milestones, please refer to:
 
 [v1.0.0.M1](https://github.com/spring-cloud/spring-cloud-contract/milestone/1?closed=1)
