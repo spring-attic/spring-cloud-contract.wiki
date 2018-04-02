@@ -28,3 +28,10 @@ Related to https://github.com/spring-cloud/spring-cloud-contract/pull/596
 - `stubRunnerOptions.stubRepositoryRoot` is a `Resource` not a `String`
 - `generateWireMockClientStubs` Gradle task got removed
 - if folder with contracts has a subfolder called contracts, we will pick contracts from the subfolder
+
+## Pact upgrade to 3.5.13
+
+Related to https://github.com/spring-cloud/spring-cloud-contract/pull/569
+
+- `PactConverter` returns a collection of Pact contracts instead of one (see https://github.com/spring-cloud/spring-cloud-contract/commit/d942bfd9d127489c447ebae3221e063099420492#diff-3c9a6ccf897ca28d932eb2bef60dc2e9R27)
+- The `testMatchers` and `stubMatchers` have been deprecated in favour of `bodyMatchers` that should be called in `request` and `response` closures
