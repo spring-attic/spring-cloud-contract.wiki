@@ -1,5 +1,11 @@
 In this doc you will be able to find the migration guide on how to migrate to Spring Cloud Contract 4.0.
 
+# Spring Cloud Contract 4.0.0-RC3
+
+- [Remove Gradle's src/test/resources/contracts checking](https://github.com/spring-cloud/spring-cloud-contract/issues/1848)
+  - Rationale: We've got a separate source set for contract tests: `contractTest`. We've deprecated searching for the `src/test/resources/contracts` a long time ago and now it's time to remove this check.
+  - Migration path: Either move your contracts from `src/test/resources/contracts` to `src/contractTest/resources/contracts` or set `contracts { contractsDslDir = file("src/test/resources/contracts") }` in your DSL
+
 # Spring Cloud Contract 4.0.0-RC2
 
 - [Remove Spring Cloud Contract Pact integration](https://github.com/spring-cloud/spring-cloud-contract/issues/1845)
